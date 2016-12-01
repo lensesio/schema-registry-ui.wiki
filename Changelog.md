@@ -1,4 +1,3 @@
-#Changelog
 
 #### Version 0.7.1 (12-Oct-16)
 bug fixes & Style changes
